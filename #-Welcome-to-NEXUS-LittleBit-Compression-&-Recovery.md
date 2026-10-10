@@ -5,15 +5,15 @@
 
 NEXUS LittleBit Compression & Recovery explores how ultra-low-bit model compression and additional training can make small language models more practical for interactive HTML dashboards and offline applications.
 
-## 🌐 Choose your language
+## 🌐 Available languages
 
-| Language | Project documentation |
-|---|---|
-| 🇬🇧 English | [Read the English page →](English) |
-| 🇯🇵 日本語 | [日本語のページを読む →](日本語) |
-| 🇫🇷 Français | [Lire la page en français →](Français) |
+The project documentation is available in:
 
-The documentation is available in **English, Japanese and French**, including the project motivation, recovery approach, reported results, limitations and research credits.
+- **English**
+- **日本語 — Japanese**
+- **Français — French**
+
+Each version covers the project motivation, recovery approach, reported results, limitations and research credits. Select your preferred language from the wiki’s page list.
 
 ## 💡 Why this project exists
 
