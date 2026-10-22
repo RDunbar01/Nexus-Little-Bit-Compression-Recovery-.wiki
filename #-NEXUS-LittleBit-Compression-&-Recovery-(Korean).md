@@ -1,3 +1,16 @@
+## 현재 릴리스: 2.7.1
+
+요구 사항, 제한 및 라이선스는 [현재 한국어 홈](https://github.com/RDunbar01/Nexus-Little-Bit-Compression-Recovery-/wiki/Home.ko)을 확인하세요. [네이티브 2.7.1 패키지](https://github.com/RDunbar01/Nexus-Little-Bit-Compression-Recovery-/tree/main/releases/2.7.1) 전체를 다운로드하고 서로 다른 릴리스를 혼합하지 마세요. [브라우저 체험판 2.7.1은 현재 공개 중](https://rdunbar01.github.io/Nexus-Little-Bit-Compression-Recovery-/Nexus_Compression_Recovery_Studio_v2_7_Browser.html)이며, 파일명은 기존 **Nexus_Compression_Recovery_Studio_v2_7_Browser.html**을 유지합니다. 브라우저 체험판에는 Python이 필요 없지만 네이티브 PyTorch 백엔드에는 전체 다운로드가 필요합니다. 페이지 시작 확인은 실제 GPU 또는 전체 모델의 동작 검증이 아닙니다.
+
+**현재 라이선스:** Nexus가 권리를 보유한 소프트웨어는 개인적·비상업적 용도로만 사용할 수 있습니다. 상업적 이용, 수정 또는 재배포를 포함한 그 밖의 이용에는 권리자의 명시적인 서면 동의가 필요합니다. 상위 프로젝트의 라이선스와 고지, 이전에 부여된 권리 및 법적으로 제한할 수 없는 권리는 변경되지 않습니다.
+
+---
+
+## 아래는 과거 문서입니다: 현재 릴리스 안내가 아닙니다
+
+**아래 원문은 프로젝트의 과거 문서로 보존됩니다. 버전, 설치, 실행 환경, 라이선스 및 성능에 관한 내용은 과거의 설명이며 2.7.1에 대한 설명이 아닙니다. 이전에 부여된 라이선스상의 권리와 상위 프로젝트의 라이선스, 크레딧 및 고지는 계속 보존됩니다.**
+
+
 # NEXUS LittleBit Compression & Recovery
 ### 인터랙티브 대시보드와 오프라인 시스템을 위한 소형 지능
 
