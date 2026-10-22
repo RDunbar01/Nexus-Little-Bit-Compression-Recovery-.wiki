@@ -1,3 +1,16 @@
+## Version actuelle : 2.7.1
+
+Consultez l’[accueil actuel en français](https://github.com/RDunbar01/Nexus-Little-Bit-Compression-Recovery-/wiki/Home.fr) pour les prérequis, limites et licences. Téléchargez l’intégralité du [paquet natif 2.7.1](https://github.com/RDunbar01/Nexus-Little-Bit-Compression-Recovery-/tree/main/releases/2.7.1) ; ne mélangez pas les versions. La [version d’essai 2.7.1 pour navigateur est en ligne](https://rdunbar01.github.io/Nexus-Little-Bit-Compression-Recovery-/Nexus_Compression_Recovery_Studio_v2_7_Browser.html) sous le nom de fichier stable **Nexus_Compression_Recovery_Studio_v2_7_Browser.html**. Elle ne nécessite pas Python ; le moteur natif PyTorch exige le téléchargement complet. Le démarrage de la page ne valide ni le GPU physique ni l’exécution d’un modèle complet.
+
+**Licence actuelle :** le logiciel appartenant à Nexus est réservé à un usage personnel et non commercial ; toute autre utilisation, notamment commerciale, ainsi que toute modification ou redistribution, nécessite le consentement écrit exprès du titulaire des droits. Les licences et mentions des projets en amont, les droits précédemment accordés et les droits ne pouvant être légalement restreints restent inchangés.
+
+---
+
+## Documentation historique ci-dessous : ne décrit pas la version actuelle
+
+**Le texte original ci-dessous est conservé comme documentation antérieure du projet. Ses affirmations sur la version, l’installation, l’environnement d’exécution, la licence et les performances sont historiques et ne concernent pas la version 2.7.1. Les droits de licence précédemment accordés ainsi que les licences, attributions et mentions des projets en amont restent préservés.**
+
+
 # NEXUS LittleBit Compression & Recovery
 ### Une intelligence compacte pour les tableaux de bord interactifs et les systèmes hors ligne
 
