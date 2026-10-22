@@ -4,7 +4,7 @@
 
 La page HTTPS est publiée et son écran initial a été vérifié. Cela ne constitue pas une qualification complète des charges WebGPU, Windows ou Radeon. L’affichage du HTML dans GitHub n’exécute pas l’application.
 
-Le correctif navigateur 2.7.1 initialise le panneau de résidence GPU après les commandes du workflow et le maintient derrière l’avertissement initial. L’écran publié a été vérifié sans accepter cet avertissement ni exécuter de modèle. La publication du paquet natif 2.7.1 reste à vérifier ; consultez le README pour le paquet actuellement disponible.
+Le paquet natif **2.7.1** est publié sur main. Ce correctif de démarrage empêche les mises à jour du titre natif de monopoliser les minuteries de l’interface. Le navigateur **2.7.1** est en ligne au lien stable v2_7_Browser ; son panneau de résidence attend les commandes du workflow et reste derrière l’avertissement initial. L’écran initial a été vérifié sans accepter cet avertissement ni exécuter de modèle. Les anciennes versions restent disponibles ; ne mélangez pas leurs composants. La revue du paquet et les contrôles d’extraction ont réussi, mais la qualification Windows, WebView2, Radeon et des modèles complets sur matériel réel reste à réaliser.
 
 Ouvrez le lien et choisissez **Check WebGPU adapter**. L’objectif des dix premières secondes est d’examiner l’interface et les capacités du navigateur, pas de télécharger un modèle ni de garantir l’entraînement ou l’inférence. Le chargement dépend de la connexion et de l’appareil.
 
@@ -38,7 +38,7 @@ Utilisez un navigateur compatible WebGPU en HTTPS ou sur une origine localhost s
 
 ### Édition installée
 
-Extrayez le ZIP complet et gardez l’installateur avec toutes ses parties de données. Chaque composant distribué doit faire moins de 10 000 000 octets ; les fichiers reconstruits et les modèles téléchargés peuvent être plus volumineux. Suivez le manifeste et le récapitulatif de l’installateur de cette version. Les réglages et tests PyTorch natifs concernent l’édition installée, pas l’édition HTML seule.
+Téléchargez ensemble tous les fichiers du [paquet 2.7.1](https://github.com/RDunbar01/Nexus-Little-Bit-Compression-Recovery-/tree/main/releases/2.7.1), en conservant leur disposition. Gardez toutes les parties de données `.nxd` numérotées à côté de [Start_Nexus.py](https://github.com/RDunbar01/Nexus-Little-Bit-Compression-Recovery-/blob/main/releases/2.7.1/Start_Nexus.py), puis lancez `python Start_Nexus.py` avec l’interpréteur compatible. Lisez le [guide correspondant](https://github.com/RDunbar01/Nexus-Little-Bit-Compression-Recovery-/blob/main/releases/2.7.1/README.md) et le récapitulatif avant de confirmer. Chaque partie `.nxd` fait au plus **10 000 000 octets** ; chaque fichier distribué, avant installation, fait moins de **20 000 000 octets**. L’archive complète, l’application reconstruite, les fichiers installés et les modèles téléchargés peuvent être plus volumineux. Ne mélangez pas les versions. Les réglages et tests PyTorch natifs concernent l’édition installée, pas l’essai HTML seul.
 
 ## Mesures et limites
 
