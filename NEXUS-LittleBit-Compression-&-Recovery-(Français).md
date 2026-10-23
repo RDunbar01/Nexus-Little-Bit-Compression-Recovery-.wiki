@@ -1,8 +1,37 @@
-## Version actuelle : 2.7.1
+# Nexus Compression & Recovery Studio
 
-Consultez l’[accueil actuel en français](https://github.com/RDunbar01/Nexus-Little-Bit-Compression-Recovery-/wiki/Home.fr) pour les prérequis, limites et licences. Téléchargez l’intégralité du [paquet natif 2.7.1](https://github.com/RDunbar01/Nexus-Little-Bit-Compression-Recovery-/tree/main/releases/2.7.1) ; ne mélangez pas les versions. La [version d’essai 2.7.1 pour navigateur est en ligne](https://rdunbar01.github.io/Nexus-Little-Bit-Compression-Recovery-/Nexus_Compression_Recovery_Studio_v2_7_Browser.html) sous le nom de fichier stable **Nexus_Compression_Recovery_Studio_v2_7_Browser.html**. Elle ne nécessite pas Python ; le moteur natif PyTorch exige le téléchargement complet. Le démarrage de la page ne valide ni le GPU physique ni l’exécution d’un modèle complet.
+**Version 2.7.1**
 
-**Licence actuelle :** le logiciel appartenant à Nexus est réservé à un usage personnel et non commercial ; toute autre utilisation, notamment commerciale, ainsi que toute modification ou redistribution, nécessite le consentement écrit exprès du titulaire des droits. Les licences et mentions des projets en amont, les droits précédemment accordés et les droits ne pouvant être légalement restreints restent inchangés.
+Compresser les modèles de langage pris en charge en représentations factorielles à faible nombre de bits, puis mesurer la qualité linguistique récupérable par entraînement de récupération.
+
+**[Essayer dans le navigateur](https://rdunbar01.github.io/Nexus-Little-Bit-Compression-Recovery-/Nexus_Compression_Recovery_Studio_v2_7_Browser.html)** · [Télécharger les composants de bureau](https://github.com/RDunbar01/Nexus-Little-Bit-Compression-Recovery-/tree/main/releases/2.7.1) · [README](https://github.com/RDunbar01/Nexus-Little-Bit-Compression-Recovery-/blob/main/README.md)
+
+Ouvrez la version d’essai pour examiner l’interface et choisissez **Check WebGPU adapter**. Aucune installation de Python n’est nécessaire. L’objectif est un premier aperçu rapide ; le chargement d’un modèle et l’exécution d’une tâche dépendent des données et de l’appareil.
+
+Paquet natif 2.7.1 ; édition navigateur 2.7.1.
+
+## Fonctionnalités
+
+- Compression factorielle à faible nombre de bits à partir de modèles et de corpus locaux.
+- Commandes de récupération guidée par un modèle enseignant et évaluation des modèles pris en charge.
+- Parcours distincts pour WebGPU dans le navigateur et PyTorch installé.
+- Journaux de progression, de durée et de diagnostic pour comparer les essais.
+
+## Contribution technique
+
+Une implémentation indépendante qui rend les expériences de compression et de récupération accessibles dans une interface graphique locale. Le programme d’entraînement de récupération Nexus prolonge cette démarche ; il ne reproduit pas un produit officiel Samsung.
+
+## Pourquoi un seul fichier HTML ?
+
+L’édition navigateur réunit l’interface, JavaScript, CSS et les noyaux WGSL dans un seul fichier HTML. Ce choix facilite les essais en ligne, le partage du lien et l’inspection, sans compilation ni CDN à l’exécution. Le fichier contient le moteur navigateur, pas les poids des modèles ni le backend PyTorch natif.
+
+Utilisez un navigateur compatible WebGPU en HTTPS. Les requêtes réseau à l’exécution, la surveillance matérielle native et les passerelles vers un serveur local sont désactivées. L’entraînement ou l’évaluation exige des entrées prises en charge. Le backend PyTorch natif nécessite le téléchargement complet.
+
+[Prérequis, installation et limites actuels](https://github.com/RDunbar01/Nexus-Little-Bit-Compression-Recovery-/wiki/Home.fr)
+
+## Utilisation et attribution
+
+Rich Dunbar / Nexus Emerging Technology. L’usage personnel ainsi que les tests et évaluations commerciaux internes sont autorisés pour les éléments appartenant à Nexus. La distribution, la modification, le déploiement en production et les autres usages commerciaux nécessitent un consentement écrit exprès. Les licences tierces et les droits déjà accordés restent inchangés. [licence](https://github.com/RDunbar01/Nexus-Little-Bit-Compression-Recovery-/blob/main/LICENSE) · [autorisation d’évaluation (en anglais)](https://github.com/RDunbar01/Nexus-Little-Bit-Compression-Recovery-/blob/main/COMMERCIAL_EVALUATION_PERMISSION.md).
 
 ---
 
