@@ -1,8 +1,37 @@
-## Current release: 2.7.1
+# Nexus Compression & Recovery Studio
 
-Use the [current English Home](https://github.com/RDunbar01/Nexus-Little-Bit-Compression-Recovery-/wiki/Home) for requirements, limits and licensing. Download the full [native 2.7.1 package](https://github.com/RDunbar01/Nexus-Little-Bit-Compression-Recovery-/tree/main/releases/2.7.1); do not mix releases. The [2.7.1 browser trial is live](https://rdunbar01.github.io/Nexus-Little-Bit-Compression-Recovery-/Nexus_Compression_Recovery_Studio_v2_7_Browser.html) under the stable **Nexus_Compression_Recovery_Studio_v2_7_Browser.html** filename. The browser trial needs no Python; the native PyTorch backend requires the full download. Page startup is not physical GPU or full-model qualification.
+**Version 2.7.1**
 
-**Current licensing:** Nexus-owned software is for personal, non-commercial use only; other use, including commercial use, modification or redistribution, requires express written consent from the rights holder. Upstream licenses and notices, previously granted rights and rights that cannot lawfully be restricted remain unchanged.
+Compress supported language models into low-bit factor representations, then use recovery training to assess how much language quality can be restored.
+
+**[Try in your browser](https://rdunbar01.github.io/Nexus-Little-Bit-Compression-Recovery-/Nexus_Compression_Recovery_Studio_v2_7_Browser.html)** · [Download the desktop components](https://github.com/RDunbar01/Nexus-Little-Bit-Compression-Recovery-/tree/main/releases/2.7.1) · [README](https://github.com/RDunbar01/Nexus-Little-Bit-Compression-Recovery-/blob/main/README.md)
+
+Open the trial to inspect the interface and choose **Check WebGPU adapter**. No Python installation is needed. The aim is a quick first look; loading a model or completing a workload depends on the inputs and device.
+
+Native package 2.7.1; browser edition 2.7.1.
+
+## What it does
+
+- Low-bit factor compression with local model and corpus inputs.
+- Teacher-guided recovery controls and evaluation of supported models.
+- Separate browser WebGPU and installed PyTorch workflows.
+- Progress, timing and diagnostic records for comparing recovery runs.
+
+## Engineering contribution
+
+An independent implementation of a compression-and-recovery workflow that makes low-bit model experiments accessible through a local graphical interface. The Nexus recovery curriculum extends the workflow rather than reproducing an official Samsung product.
+
+## Why a single HTML file?
+
+The browser edition packages its interface, JavaScript, CSS and WGSL kernels in one HTML file. This makes online trials easy to open, link to and inspect without a build step or runtime CDN. The file contains the browser engine, not model weights or the native PyTorch backend.
+
+Use a compatible WebGPU browser over HTTPS. Runtime network requests, native hardware monitoring and local-server bridges are disabled. Actual training or evaluation requires supported inputs. The native PyTorch backend requires the full download.
+
+[Current requirements, installation and limits](https://github.com/RDunbar01/Nexus-Little-Bit-Compression-Recovery-/wiki/Home)
+
+## Use and attribution
+
+Rich Dunbar / Nexus Emerging Technology. Personal use and internal commercial testing and evaluation are permitted for Nexus-owned material. Distribution, modification, production deployment and other commercial use require express written consent. Third-party licenses and previously granted rights remain unchanged. [license](https://github.com/RDunbar01/Nexus-Little-Bit-Compression-Recovery-/blob/main/LICENSE) · [evaluation permission (English)](https://github.com/RDunbar01/Nexus-Little-Bit-Compression-Recovery-/blob/main/COMMERCIAL_EVALUATION_PERMISSION.md).
 
 ---
 
