@@ -1,8 +1,37 @@
-## 현재 릴리스: 2.7.1
+# Nexus Compression & Recovery Studio
 
-요구 사항, 제한 및 라이선스는 [현재 한국어 홈](https://github.com/RDunbar01/Nexus-Little-Bit-Compression-Recovery-/wiki/Home.ko)을 확인하세요. [네이티브 2.7.1 패키지](https://github.com/RDunbar01/Nexus-Little-Bit-Compression-Recovery-/tree/main/releases/2.7.1) 전체를 다운로드하고 서로 다른 릴리스를 혼합하지 마세요. [브라우저 체험판 2.7.1은 현재 공개 중](https://rdunbar01.github.io/Nexus-Little-Bit-Compression-Recovery-/Nexus_Compression_Recovery_Studio_v2_7_Browser.html)이며, 파일명은 기존 **Nexus_Compression_Recovery_Studio_v2_7_Browser.html**을 유지합니다. 브라우저 체험판에는 Python이 필요 없지만 네이티브 PyTorch 백엔드에는 전체 다운로드가 필요합니다. 페이지 시작 확인은 실제 GPU 또는 전체 모델의 동작 검증이 아닙니다.
+**Version 2.7.1**
 
-**현재 라이선스:** Nexus가 권리를 보유한 소프트웨어는 개인적·비상업적 용도로만 사용할 수 있습니다. 상업적 이용, 수정 또는 재배포를 포함한 그 밖의 이용에는 권리자의 명시적인 서면 동의가 필요합니다. 상위 프로젝트의 라이선스와 고지, 이전에 부여된 권리 및 법적으로 제한할 수 없는 권리는 변경되지 않습니다.
+지원되는 언어 모델을 저비트 인수 표현으로 압축하고, 복구 훈련으로 언어 품질을 얼마나 회복할 수 있는지 평가합니다.
+
+**[브라우저에서 체험하기](https://rdunbar01.github.io/Nexus-Little-Bit-Compression-Recovery-/Nexus_Compression_Recovery_Studio_v2_7_Browser.html)** · [데스크톱 구성 요소 다운로드](https://github.com/RDunbar01/Nexus-Little-Bit-Compression-Recovery-/tree/main/releases/2.7.1) · [README](https://github.com/RDunbar01/Nexus-Little-Bit-Compression-Recovery-/blob/main/README.md)
+
+체험 페이지에서 인터페이스를 살펴보고 **Check WebGPU adapter**를 선택하세요. Python을 설치할 필요가 없습니다. 빠르게 살펴보기 위한 시작점이며, 모델을 불러오거나 작업을 완료하는 시간은 입력과 기기에 따라 달라집니다.
+
+네이티브 패키지 2.7.1, 브라우저 에디션 2.7.1.
+
+## 주요 기능
+
+- 로컬 모델과 말뭉치를 사용하는 저비트 인수 압축.
+- 교사 모델 기반 복구 제어와 지원 모델 평가.
+- 브라우저 WebGPU와 설치형 PyTorch의 별도 작업 흐름.
+- 복구 실행을 비교하기 위한 진행률, 시간 및 진단 기록.
+
+## 기술적 기여
+
+압축 및 복구 실험을 로컬 그래픽 인터페이스에서 다루도록 만든 독립 구현입니다. Nexus 복구 학습 과정은 이 작업 흐름을 확장한 것이며 Samsung 공식 제품을 재현한 것이 아닙니다.
+
+## 단일 HTML 파일을 사용하는 이유
+
+브라우저 에디션은 인터페이스, JavaScript, CSS와 WGSL 커널을 하나의 HTML 파일에 담습니다. 빌드 과정이나 실행 시 CDN 없이 온라인 체험을 열고, 링크를 공유하고, 내용을 살펴보기 위한 구성입니다. 이 파일에는 브라우저 엔진이 들어 있으며 모델 가중치나 네이티브 PyTorch 백엔드는 포함되지 않습니다.
+
+HTTPS에서 WebGPU 호환 브라우저를 사용하세요. 실행 중 네트워크 요청, 네이티브 하드웨어 모니터링, 로컬 서버 연결은 비활성화되어 있습니다. 실제 훈련이나 평가에는 지원되는 입력이 필요합니다. 네이티브 PyTorch 백엔드는 전체 다운로드가 필요합니다.
+
+[현재 요구 사항, 설치 및 제한](https://github.com/RDunbar01/Nexus-Little-Bit-Compression-Recovery-/wiki/Home.ko)
+
+## 이용 조건 및 제작
+
+Rich Dunbar / Nexus Emerging Technology. Nexus가 권리를 보유한 자료는 개인적 이용과 내부 상업적 테스트 및 평가에 사용할 수 있습니다. 배포, 수정, 운영 환경 배포 및 그 밖의 상업적 이용에는 명시적인 서면 동의가 필요합니다. 제3자 라이선스와 이미 부여된 권리는 변경되지 않습니다. [라이선스](https://github.com/RDunbar01/Nexus-Little-Bit-Compression-Recovery-/blob/main/LICENSE) · [평가 추가 허가(영문)](https://github.com/RDunbar01/Nexus-Little-Bit-Compression-Recovery-/blob/main/COMMERCIAL_EVALUATION_PERMISSION.md).
 
 ---
 
